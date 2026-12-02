@@ -34,12 +34,3 @@ python scripts/run_sql.py       # also creates data/processed/lead_funnel.db
 python scripts/build_excel.py   # open in Excel to calculate formulas
 python scripts/build_reports.py # PDF is exported separately from the DOCX
 ```
-If you change the data, update the figures typed into this README and `powerbi/BUILD_GUIDE.md`.
-
-## Publish to GitHub
-```bash
-git init && git add . && git commit -m "Lead funnel optimisation project"
-git branch -M main
-git remote add origin https://github.com/<your-username>/lead-funnel-optimisation.git
-git push -u origin main
-```

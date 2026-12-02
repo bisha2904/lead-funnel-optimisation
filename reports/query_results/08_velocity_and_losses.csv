@@ -1,0 +1,21 @@
+highest_stage,lost_reason,leads,pct_within_stage
+Lead,No response,2016,30.9
+Lead,Poor fit,1415,21.7
+Lead,Budget,1351,20.7
+Lead,Timing,975,15.0
+Lead,Competitor,760,11.7
+MQL,No response,836,29.8
+MQL,Poor fit,652,23.3
+MQL,Budget,584,20.8
+MQL,Timing,382,13.6
+MQL,Competitor,348,12.4
+Opportunity,No response,358,29.7
+Opportunity,Poor fit,265,22.0
+Opportunity,Budget,264,21.9
+Opportunity,Timing,164,13.6
+Opportunity,Competitor,156,12.9
+SQL,No response,334,32.0
+SQL,Budget,224,21.5
+SQL,Poor fit,218,20.9
+SQL,Competitor,134,12.8
+SQL,Timing,134,12.8

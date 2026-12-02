@@ -1,0 +1,13 @@
+company_size,region,leads,won,win_rate_pct,revenue
+Enterprise,South,457,16,3.5,13742000
+Mid-Market,North,1001,42,4.2,10658000
+Enterprise,North,410,15,3.66,10459000
+Mid-Market,South,1166,37,3.17,9744000
+Mid-Market,West,923,35,3.79,9011000
+Enterprise,West,364,10,2.75,7579000
+Enterprise,East,223,10,4.48,7520000
+SMB,North,1900,77,4.05,7149000
+SMB,West,1778,66,3.71,6298000
+SMB,South,2179,66,3.03,6262000
+Mid-Market,East,558,20,3.58,5490000
+SMB,East,1041,36,3.46,3556000

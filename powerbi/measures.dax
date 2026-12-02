@@ -1,0 +1,27 @@
+// ---- Calculated tables (Modeling > New table)
+Date = ADDCOLUMNS(CALENDAR(DATE(2025,1,1), DATE(2025,12,31)),
+    "Month", FORMAT([Date], "MMM yyyy"), "MonthSort", YEAR([Date]) * 100 + MONTH([Date]))
+Source = DISTINCT(Leads[source])
+Stage = DATATABLE("Stage", STRING, "StageOrder", INTEGER,
+    {{"Lead",1},{"MQL",2},{"SQL",3},{"Opportunity",4},{"Won",5}})
+
+// ---- Measures (Modeling > New measure, one at a time)
+Total Leads = COUNTROWS(Leads)
+MQLs = SUM(Leads[is_mql])
+SQLs = SUM(Leads[is_sql])
+Opportunities = SUM(Leads[is_opportunity])
+Won Deals = SUM(Leads[is_won])
+Funnel Count = SWITCH(SELECTEDVALUE(Stage[Stage]), "Lead", [Total Leads], "MQL", [MQLs],
+    "SQL", [SQLs], "Opportunity", [Opportunities], "Won", [Won Deals])
+Lead to MQL % = DIVIDE([MQLs], [Total Leads])
+MQL to SQL % = DIVIDE([SQLs], [MQLs])
+SQL to Opp % = DIVIDE([Opportunities], [SQLs])
+Opp to Won % = DIVIDE([Won Deals], [Opportunities])
+Win Rate % = DIVIDE([Won Deals], [Total Leads])
+Revenue = SUM(Leads[deal_value_inr])
+Spend = SUM(Spend[spend_inr])
+Revenue to Spend = DIVIDE([Revenue], [Spend])
+Cost per Lead = DIVIDE([Spend], [Total Leads])
+Cost per Win = DIVIDE([Spend], [Won Deals])
+Avg Deal = DIVIDE([Revenue], [Won Deals])
+Median Response Hours = MEDIAN(Leads[first_response_hours])

@@ -1,0 +1,5 @@
+check_name,failures
+funnel_order_violation,0
+date_order_violation,0
+value_without_win,0
+unknown_rep,0
